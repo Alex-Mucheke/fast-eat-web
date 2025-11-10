@@ -1,11 +1,6 @@
 <div align="center">
   
-  ![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/fasteat)
-  ![GitHub stars](https://img.shields.io/github/stars/codewithsadee/fasteat?style=social)
-  ![GitHub forks](https://img.shields.io/github/forks/codewithsadee/fasteat?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-  [![YouTube Video Views](https://img.shields.io/youtube/views/P_yKqjx35J4?style=social)](https://youtu.be/P_yKqjx35J4)
-
+  !
   <br />
   <br />
 
@@ -13,7 +8,7 @@
 
   Fasteat is a fully responsive food delivery website, <br />Responsive for all devices, build using HTML, CSS, and JavaScript.
 
-  <a href="https://codewithsadee.github.io/fasteat/"><strong>➥ Live Demo</strong></a>
+  <a href="><strong>➥ Live Demo</strong></a>
 
 </div>
 
@@ -36,20 +31,18 @@ To run **Fasteat** locally, run this command on your git bash:
 Linux and macOS:
 
 ```bash
-sudo git clone https://github.com/codewithsadee/fasteat.git
-```
+
 
 Windows:
 
-```bash
-git clone https://github.com/codewithsadee/fasteat.git
-```
+
 
 ### Contact
 
-If you want to contact with me you can reach me at [Twitter](https://www.twitter.com/codewithsadee).
+If you want to contact with me you can reach me at 
 
 ### License
 
 This project is **free to use** and does not contains any license.
+# fast-eat-web
 # fast-eat-web
